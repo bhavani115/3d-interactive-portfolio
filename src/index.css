@@ -27,7 +27,6 @@ html {
   background: #1f2937;
   border-radius: 4px;
 }
-
 ::-webkit-scrollbar-thumb:hover {
   background: #374151;
 }

@@ -14,6 +14,7 @@ export default defineConfig([
       reactRefresh.configs.vite,
     ],
     languageOptions: {
+<<<<<<< HEAD
       ecmaVersion: 2020,
       globals: globals.browser,
       parserOptions: {
@@ -24,6 +25,10 @@ export default defineConfig([
     },
     rules: {
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+=======
+      globals: globals.browser,
+      parserOptions: { ecmaFeatures: { jsx: true } },
+>>>>>>> ded8bd2fa73712e2357dd964d5d5c17f5c1109d8
     },
   },
 ])
